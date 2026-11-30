@@ -32,17 +32,43 @@ This project demonstrates modern frontend development practices, API integration
 - React Router
 - REST APIs
 - Vite
+- Node.js
+- npm
 - Git & GitHub
 - GitHub Pages
+- Visual Studio Code
 
 ## ⚙️ Getting Started
 
 ### Prerequisites
 
-- Node.js
+- Node.js v24 (LTS recommended)
 - npm
 - Git
 - Visual Studio Code (recommended)
+- Node Version Manager (NVM, optional)
+
+### Node.js Setup
+
+Check your current Node.js version:
+
+```bash
+node -v
+```
+
+If using NVM, install and switch to Node.js 24:
+
+```bash
+nvm install 24
+nvm use 24
+```
+
+Verify your Node.js and npm versions:
+
+```bash
+node -v
+npm -v
+```
 
 ### Installation
 
@@ -82,6 +108,7 @@ This project demonstrates modern frontend development practices, API integration
 - Implemented client-side navigation with React Router.
 - Created loading states and skeleton components for smoother user interactions.
 - Designed responsive layouts across multiple screen sizes.
+- Utilized Git and GitHub for version control and deployment.
 
 ## 🎯 What I Learned
 
@@ -93,6 +120,7 @@ Through this project, I strengthened my understanding of:
 - Responsive UI development
 - Performance optimization
 - Debugging and problem-solving
+- Dependency and development environment management
 - Version control and application deployment
 
 ## 👩‍💻 Author
